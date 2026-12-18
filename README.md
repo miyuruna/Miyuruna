@@ -20,4 +20,3 @@
     alt="Miyuruna's GitHub Stats"
   />
 </div>
-</div>
