@@ -8,13 +8,18 @@
 </p>
 
 <p align="center">
-  <i>A little romantic, a little philosophical. ♡</i>
-  <br/>
-  <sub>✧ Welcome to my GitHub ✧</sub>
+  <i>
+    "Let sweet grace spread across the world...<br>
+    Forward! We shall become the Masters of Desserts!" ♡
+  </i>
+</p>
+
+<p align="center">
+  ✧ Welcome to my GitHub ✧
 </p>
 
 <div align="center">
-  <img src="./image/back.png" width="180" align="left" alt="Avatar" />
+  <img src="./image/background.png" width="180" align="left" alt="Avatar" />
 
   <img
     src="https://github-readme-stats.vercel.app/api?username=miyuruna&show_icons=true&hide_border=true&bg_color=FFF8F0&title_color=F796BE&icon_color=F796BE&text_color=57606A&rank_icon=github"
