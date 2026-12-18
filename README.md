@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img><img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=45&letterSpacing=3px&pause=1000&color=F796BE&center=true&vCenter=true&repeat=false&width=435&height=70&lines=Miyuruna 🍰" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=45&letterSpacing=3px&pause=1000&color=F796BE&center=true&vCenter=true&repeat=false&width=435&height=70&lines=Miyuruna 🍰" />
   </a>
 </p>
 
